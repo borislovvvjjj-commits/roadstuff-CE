@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "roadstuff:asphaltline",
+   "data": 0
+  },
+  "title": {
+   "translate": "achievement.roadstuff_craftasphaltline"
+  },
+  "description": {
+   "translate": "achievement.roadstuff_craftasphaltline.desc"
+  }
+ },
+ "parent": "roadstuff:getbitumen",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "item": "roadstuff:asphaltline"
+     }
+    ]
+   }
+  }
+ }
+}

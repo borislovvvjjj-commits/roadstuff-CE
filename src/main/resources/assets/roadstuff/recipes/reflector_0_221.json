@@ -1,0 +1,26 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X ",
+  "YZ"
+ ],
+ "key": {
+  "X": {
+   "type": "forge:ore_dict",
+   "ore": "ingotIron"
+  },
+  "Y": {
+   "type": "forge:ore_dict",
+   "ore": "gemQuartz"
+  },
+  "Z": {
+   "type": "forge:ore_dict",
+   "ore": "dyeWhite"
+  }
+ },
+ "result": {
+  "item": "roadstuff:reflector",
+  "data": 0,
+  "count": 8
+ }
+}

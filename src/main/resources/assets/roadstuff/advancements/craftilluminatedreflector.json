@@ -1,0 +1,45 @@
+{
+ "display": {
+  "icon": {
+   "item": "roadstuff:reflector",
+   "data": 3
+  },
+  "title": {
+   "translate": "achievement.roadstuff_craftilluminatedreflector"
+  },
+  "description": {
+   "translate": "achievement.roadstuff_craftilluminatedreflector.desc"
+  }
+ },
+ "parent": "roadstuff:getbitumen",
+ "criteria": {
+  "r2": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "item": "roadstuff:reflector",
+      "data": 2
+     }
+    ]
+   }
+  },
+  "r3": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "item": "roadstuff:reflector",
+      "data": 3
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "r2",
+   "r3"
+  ]
+ ]
+}

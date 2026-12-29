@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X  ",
+  "XY ",
+  "X  "
+ ],
+ "key": {
+  "X": {
+   "item": "roadstuff:concreteline",
+   "data": 0
+  },
+  "Y": {
+   "item": "roadstuff:concreteline",
+   "data": 4
+  }
+ },
+ "result": {
+  "item": "roadstuff:concretexcross",
+  "data": 2,
+  "count": 4
+ }
+}

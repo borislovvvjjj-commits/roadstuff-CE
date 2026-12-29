@@ -1,0 +1,18 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X",
+  "XX"
+ ],
+ "key": {
+  "X": {
+   "item": "roadstuff:asphaltarrow",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "roadstuff:asphaltarrow2",
+  "data": 0,
+  "count": 3
+ }
+}

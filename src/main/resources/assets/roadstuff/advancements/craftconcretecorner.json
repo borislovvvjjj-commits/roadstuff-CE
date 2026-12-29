@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "roadstuff:concretecorner",
+   "data": 0
+  },
+  "title": {
+   "translate": "achievement.roadstuff_craftconcretecorner"
+  },
+  "description": {
+   "translate": "achievement.roadstuff_craftconcretecorner.desc"
+  }
+ },
+ "parent": "roadstuff:getbitumen",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "item": "roadstuff:concretecorner"
+     }
+    ]
+   }
+  }
+ }
+}

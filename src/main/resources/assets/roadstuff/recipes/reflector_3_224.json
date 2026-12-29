@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X",
+  "Y"
+ ],
+ "key": {
+  "X": {
+   "item": "roadstuff:reflector",
+   "data": 1
+  },
+  "Y": {
+   "type": "forge:ore_dict",
+   "ore": "dustGlowstone"
+  }
+ },
+ "result": {
+  "item": "roadstuff:reflector",
+  "data": 3,
+  "count": 1
+ }
+}

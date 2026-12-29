@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "X",
+  "Y"
+ ],
+ "key": {
+  "X": {
+   "item": "roadstuff:asphaltline",
+   "data": 5
+  },
+  "Y": {
+   "item": "roadstuff:asphaltblock",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "roadstuff:asphaltcorner2",
+  "data": 3,
+  "count": 2
+ }
+}

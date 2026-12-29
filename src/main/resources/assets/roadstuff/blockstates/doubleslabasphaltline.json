@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "meta=0": {
+   "model": "roadstuff:doubleslabasphaltline_0"
+  },
+  "meta=1": {
+   "model": "roadstuff:doubleslabasphaltline_1"
+  },
+  "meta=2": {
+   "model": "roadstuff:doubleslabasphaltline_2"
+  },
+  "meta=3": {
+   "model": "roadstuff:doubleslabasphaltline_3"
+  },
+  "meta=4": {
+   "model": "roadstuff:doubleslabasphaltline_4"
+  },
+  "meta=5": {
+   "model": "roadstuff:doubleslabasphaltline_5"
+  },
+  "meta=6": {
+   "model": "roadstuff:doubleslabasphaltline_6"
+  },
+  "meta=7": {
+   "model": "roadstuff:doubleslabasphaltline_7"
+  },
+  "meta=8": {
+   "model": "roadstuff:doubleslabasphaltline_8"
+  },
+  "meta=9": {
+   "model": "roadstuff:doubleslabasphaltline_9"
+  },
+  "meta=10": {
+   "model": "roadstuff:doubleslabasphaltline_10"
+  },
+  "meta=11": {
+   "model": "roadstuff:doubleslabasphaltline_11"
+  },
+  "meta=12": {
+   "model": "roadstuff:doubleslabasphaltline_12"
+  },
+  "meta=13": {
+   "model": "roadstuff:doubleslabasphaltline_13"
+  },
+  "meta=14": {
+   "model": "roadstuff:doubleslabasphaltline_14"
+  },
+  "meta=15": {
+   "model": "roadstuff:doubleslabasphaltline_15"
+  }
+ }
+}

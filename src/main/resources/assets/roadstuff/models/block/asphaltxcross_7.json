@@ -1,0 +1,53 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "down": "roadstuff:blocks/asphalt/asphaltbase",
+  "up": "roadstuff:blocks/asphalt/asphaltswl",
+  "north": "roadstuff:blocks/asphalt/asphaltswl",
+  "south": "roadstuff:blocks/asphalt/asphaltswl",
+  "west": "roadstuff:blocks/asphalt/asphaltswl",
+  "east": "roadstuff:blocks/asphalt/asphaltswl",
+  "particle": "roadstuff:blocks/asphalt/asphaltswl"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down",
+     "cullface": "down"
+    },
+    "up": {
+     "texture": "#up",
+     "cullface": "up",
+     "rotation": 90
+    },
+    "north": {
+     "texture": "#north",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#south",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#west",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#east",
+     "cullface": "east"
+    }
+   }
+  }
+ ]
+}

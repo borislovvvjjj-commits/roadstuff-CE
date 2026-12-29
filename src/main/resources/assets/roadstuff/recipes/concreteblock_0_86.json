@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XY",
+  "YX"
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:sand",
+   "data": 32767
+  },
+  "Y": {
+   "item": "minecraft:gravel",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "roadstuff:concreteblock",
+  "data": 0,
+  "count": 4
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "down": "roadstuff:blocks/reflectorwhite",
+  "up": "roadstuff:blocks/reflectorwhite",
+  "north": "roadstuff:blocks/reflectorwhite",
+  "south": "roadstuff:blocks/reflectorwhite",
+  "west": "roadstuff:blocks/reflectorwhite",
+  "east": "roadstuff:blocks/reflectorwhite",
+  "particle": "roadstuff:blocks/reflectorwhite"
+ },
+ "elements": [
+  {
+   "from": [
+    2.0,
+    0.0,
+    2.0
+   ],
+   "to": [
+    14.0,
+    1.6,
+    14.0
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down",
+     "uv": [
+      2.0,
+      2.0,
+      14.0,
+      14.0
+     ]
+    },
+    "up": {
+     "texture": "#up",
+     "uv": [
+      2.0,
+      2.0,
+      14.0,
+      14.0
+     ]
+    },
+    "north": {
+     "texture": "#north",
+     "uv": [
+      2.0,
+      14.4,
+      14.0,
+      16.0
+     ]
+    },
+    "south": {
+     "texture": "#south",
+     "uv": [
+      2.0,
+      14.4,
+      14.0,
+      16.0
+     ]
+    },
+    "west": {
+     "texture": "#west",
+     "uv": [
+      2.0,
+      14.4,
+      14.0,
+      16.0
+     ]
+    },
+    "east": {
+     "texture": "#east",
+     "uv": [
+      2.0,
+      14.4,
+      14.0,
+      16.0
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2.0,
+    1.6,
+    3.0
+   ],
+   "to": [
+    14.0,
+    3.2,
+    13.08
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down",
+     "uv": [
+      2.0,
+      3.0,
+      14.0,
+      13.08
+     ]
+    },
+    "up": {
+     "texture": "#up",
+     "uv": [
+      2.0,
+      3.0,
+      14.0,
+      13.08
+     ]
+    },
+    "north": {
+     "texture": "#north",
+     "uv": [
+      2.0,
+      12.8,
+      14.0,
+      14.4
+     ]
+    },
+    "south": {
+     "texture": "#south",
+     "uv": [
+      2.0,
+      12.8,
+      14.0,
+      14.4
+     ]
+    },
+    "west": {
+     "texture": "#west",
+     "uv": [
+      3.0,
+      12.8,
+      13.08,
+      14.4
+     ]
+    },
+    "east": {
+     "texture": "#east",
+     "uv": [
+      2.92,
+      12.8,
+      13.0,
+      14.4
+     ]
+    }
+   }
+  }
+ ]
+}

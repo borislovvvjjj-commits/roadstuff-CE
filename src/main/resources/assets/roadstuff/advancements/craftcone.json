@@ -1,0 +1,27 @@
+{
+ "display": {
+  "icon": {
+   "item": "roadstuff:cone",
+   "data": 0
+  },
+  "title": {
+   "translate": "achievement.roadstuff_craftcone"
+  },
+  "description": {
+   "translate": "achievement.roadstuff_craftcone.desc"
+  }
+ },
+ "parent": "roadstuff:getbitumen",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "item": "roadstuff:cone"
+     }
+    ]
+   }
+  }
+ }
+}

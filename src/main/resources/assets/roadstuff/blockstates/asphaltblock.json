@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "meta=0": {
+   "model": "roadstuff:asphaltblock_0"
+  },
+  "meta=1": {
+   "model": "roadstuff:asphaltblock_1"
+  },
+  "meta=2": {
+   "model": "roadstuff:asphaltblock_2"
+  },
+  "meta=3": {
+   "model": "roadstuff:asphaltblock_3"
+  },
+  "meta=4": {
+   "model": "roadstuff:asphaltblock_4"
+  },
+  "meta=5": {
+   "model": "roadstuff:asphaltblock_5"
+  },
+  "meta=6": {
+   "model": "roadstuff:asphaltblock_6"
+  },
+  "meta=7": {
+   "model": "roadstuff:asphaltblock_7"
+  },
+  "meta=8": {
+   "model": "roadstuff:asphaltblock_8"
+  },
+  "meta=9": {
+   "model": "roadstuff:asphaltblock_9"
+  },
+  "meta=10": {
+   "model": "roadstuff:asphaltblock_10"
+  },
+  "meta=11": {
+   "model": "roadstuff:asphaltblock_11"
+  },
+  "meta=12": {
+   "model": "roadstuff:asphaltblock_12"
+  },
+  "meta=13": {
+   "model": "roadstuff:asphaltblock_13"
+  },
+  "meta=14": {
+   "model": "roadstuff:asphaltblock_14"
+  },
+  "meta=15": {
+   "model": "roadstuff:asphaltblock_15"
+  }
+ }
+}

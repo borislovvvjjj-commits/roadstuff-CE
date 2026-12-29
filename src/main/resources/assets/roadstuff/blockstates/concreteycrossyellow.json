@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "meta=0": {
+   "model": "roadstuff:concreteycrossyellow_0"
+  },
+  "meta=1": {
+   "model": "roadstuff:concreteycrossyellow_1"
+  },
+  "meta=2": {
+   "model": "roadstuff:concreteycrossyellow_2"
+  },
+  "meta=3": {
+   "model": "roadstuff:concreteycrossyellow_3"
+  },
+  "meta=4": {
+   "model": "roadstuff:concreteycrossyellow_4"
+  },
+  "meta=5": {
+   "model": "roadstuff:concreteycrossyellow_5"
+  },
+  "meta=6": {
+   "model": "roadstuff:concreteycrossyellow_6"
+  },
+  "meta=7": {
+   "model": "roadstuff:concreteycrossyellow_7"
+  },
+  "meta=8": {
+   "model": "roadstuff:concreteycrossyellow_8"
+  },
+  "meta=9": {
+   "model": "roadstuff:concreteycrossyellow_9"
+  },
+  "meta=10": {
+   "model": "roadstuff:concreteycrossyellow_10"
+  },
+  "meta=11": {
+   "model": "roadstuff:concreteycrossyellow_11"
+  },
+  "meta=12": {
+   "model": "roadstuff:concreteycrossyellow_12"
+  },
+  "meta=13": {
+   "model": "roadstuff:concreteycrossyellow_13"
+  },
+  "meta=14": {
+   "model": "roadstuff:concreteycrossyellow_14"
+  },
+  "meta=15": {
+   "model": "roadstuff:concreteycrossyellow_15"
+  }
+ }
+}

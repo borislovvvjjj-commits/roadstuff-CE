@@ -1,0 +1,52 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "down": "roadstuff:blocks/concrete/concretebase",
+  "up": "roadstuff:blocks/concrete/concretedyl",
+  "north": "roadstuff:blocks/concrete/concretebase",
+  "south": "roadstuff:blocks/concrete/concretebase",
+  "west": "roadstuff:blocks/concrete/concretedyl",
+  "east": "roadstuff:blocks/concrete/concretedyl",
+  "particle": "roadstuff:blocks/concrete/concretedyl"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    8,
+    0
+   ],
+   "to": [
+    16,
+    16,
+    16
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down"
+    },
+    "up": {
+     "texture": "#up",
+     "cullface": "up",
+     "rotation": 90
+    },
+    "north": {
+     "texture": "#north",
+     "cullface": "north"
+    },
+    "south": {
+     "texture": "#south",
+     "cullface": "south"
+    },
+    "west": {
+     "texture": "#west",
+     "cullface": "west"
+    },
+    "east": {
+     "texture": "#east",
+     "cullface": "east"
+    }
+   }
+  }
+ ]
+}

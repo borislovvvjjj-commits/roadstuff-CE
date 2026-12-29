@@ -1,0 +1,11 @@
+[{
+  "modid": "roadstuff",
+  "name": "Road Stuff",
+  "description": "Road Stuff brings everything you needs for your road dreams in Minecraft.",
+  "version": "1.0.3-1.12.2",
+  "mcversion": "1.12.2",
+  "url": "www.killermapper.net",
+  "authorList": ["KillerMapper"],
+  "credits": "MinecraftForgeFrance, BrokenSwing, everyone who worked on Forge, Akosjun for Hungarian translation",
+  "logoFile": "assets/roadstuff/textures/gui/logo.png"
+}]

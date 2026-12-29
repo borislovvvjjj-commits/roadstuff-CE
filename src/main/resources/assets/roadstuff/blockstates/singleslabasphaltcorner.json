@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "meta=0": {
+   "model": "roadstuff:singleslabasphaltcorner_0"
+  },
+  "meta=1": {
+   "model": "roadstuff:singleslabasphaltcorner_1"
+  },
+  "meta=2": {
+   "model": "roadstuff:singleslabasphaltcorner_2"
+  },
+  "meta=3": {
+   "model": "roadstuff:singleslabasphaltcorner_3"
+  },
+  "meta=4": {
+   "model": "roadstuff:singleslabasphaltcorner_4"
+  },
+  "meta=5": {
+   "model": "roadstuff:singleslabasphaltcorner_5"
+  },
+  "meta=6": {
+   "model": "roadstuff:singleslabasphaltcorner_6"
+  },
+  "meta=7": {
+   "model": "roadstuff:singleslabasphaltcorner_7"
+  },
+  "meta=8": {
+   "model": "roadstuff:singleslabasphaltcorner_8"
+  },
+  "meta=9": {
+   "model": "roadstuff:singleslabasphaltcorner_9"
+  },
+  "meta=10": {
+   "model": "roadstuff:singleslabasphaltcorner_10"
+  },
+  "meta=11": {
+   "model": "roadstuff:singleslabasphaltcorner_11"
+  },
+  "meta=12": {
+   "model": "roadstuff:singleslabasphaltcorner_12"
+  },
+  "meta=13": {
+   "model": "roadstuff:singleslabasphaltcorner_13"
+  },
+  "meta=14": {
+   "model": "roadstuff:singleslabasphaltcorner_14"
+  },
+  "meta=15": {
+   "model": "roadstuff:singleslabasphaltcorner_15"
+  }
+ }
+}

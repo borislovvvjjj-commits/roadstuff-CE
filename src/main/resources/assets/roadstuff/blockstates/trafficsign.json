@@ -1,0 +1,52 @@
+{
+ "variants": {
+  "meta=0": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=1": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=2": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=3": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=4": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=5": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=6": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=7": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=8": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=9": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=10": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=11": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=12": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=13": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=14": {
+   "model": "roadstuff:trafficsign"
+  },
+  "meta=15": {
+   "model": "roadstuff:trafficsign"
+  }
+ }
+}

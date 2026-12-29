@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "Y",
+  "X"
+ ],
+ "key": {
+  "Y": {
+   "type": "forge:ore_dict",
+   "ore": "dyeWhite"
+  },
+  "X": {
+   "item": "roadstuff:concreteblock",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "roadstuff:concreteline",
+  "data": 0,
+  "count": 1
+ }
+}

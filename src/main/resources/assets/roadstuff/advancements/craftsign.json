@@ -1,0 +1,28 @@
+{
+ "display": {
+  "icon": {
+   "item": "roadstuff:trafficsign",
+   "data": 1
+  },
+  "title": {
+   "translate": "achievement.roadstuff_craftsign"
+  },
+  "description": {
+   "translate": "achievement.roadstuff_craftsign.desc"
+  }
+ },
+ "parent": "roadstuff:getbitumen",
+ "criteria": {
+  "done": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "item": "roadstuff:trafficsign",
+      "data": 1
+     }
+    ]
+   }
+  }
+ }
+}

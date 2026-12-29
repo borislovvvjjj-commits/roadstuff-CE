@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XX"
+ ],
+ "key": {
+  "X": {
+   "item": "roadstuff:concreteblock",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "roadstuff:singleslabconcrete",
+  "data": 0,
+  "count": 4
+ }
+}

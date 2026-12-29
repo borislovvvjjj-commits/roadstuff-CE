@@ -1,0 +1,150 @@
+{
+ "parent": "block/block",
+ "textures": {
+  "down": "roadstuff:blocks/reflectorwhite",
+  "up": "roadstuff:blocks/reflectorwhite",
+  "north": "roadstuff:blocks/reflectorwhite",
+  "south": "roadstuff:blocks/reflectorwhite",
+  "west": "roadstuff:blocks/reflectorwhite",
+  "east": "roadstuff:blocks/reflectorwhite",
+  "particle": "roadstuff:blocks/reflectorwhite"
+ },
+ "elements": [
+  {
+   "from": [
+    5.0,
+    0.0,
+    5.0
+   ],
+   "to": [
+    11.0,
+    0.8,
+    11.0
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down",
+     "uv": [
+      5.0,
+      5.0,
+      11.0,
+      11.0
+     ]
+    },
+    "up": {
+     "texture": "#up",
+     "uv": [
+      5.0,
+      5.0,
+      11.0,
+      11.0
+     ]
+    },
+    "north": {
+     "texture": "#north",
+     "uv": [
+      5.0,
+      15.2,
+      11.0,
+      16.0
+     ]
+    },
+    "south": {
+     "texture": "#south",
+     "uv": [
+      5.0,
+      15.2,
+      11.0,
+      16.0
+     ]
+    },
+    "west": {
+     "texture": "#west",
+     "uv": [
+      5.0,
+      15.2,
+      11.0,
+      16.0
+     ]
+    },
+    "east": {
+     "texture": "#east",
+     "uv": [
+      5.0,
+      15.2,
+      11.0,
+      16.0
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    6.0,
+    0.8,
+    5.0
+   ],
+   "to": [
+    10.0,
+    1.6,
+    11.0
+   ],
+   "faces": {
+    "down": {
+     "texture": "#down",
+     "uv": [
+      6.0,
+      5.0,
+      10.0,
+      11.0
+     ]
+    },
+    "up": {
+     "texture": "#up",
+     "uv": [
+      6.0,
+      5.0,
+      10.0,
+      11.0
+     ]
+    },
+    "north": {
+     "texture": "#north",
+     "uv": [
+      6.0,
+      14.4,
+      10.0,
+      15.2
+     ]
+    },
+    "south": {
+     "texture": "#south",
+     "uv": [
+      6.0,
+      14.4,
+      10.0,
+      15.2
+     ]
+    },
+    "west": {
+     "texture": "#west",
+     "uv": [
+      5.0,
+      14.4,
+      11.0,
+      15.2
+     ]
+    },
+    "east": {
+     "texture": "#east",
+     "uv": [
+      5.0,
+      14.4,
+      11.0,
+      15.2
+     ]
+    }
+   }
+  }
+ ]
+}

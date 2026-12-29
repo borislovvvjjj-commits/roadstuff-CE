@@ -1,0 +1,27 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " Z ",
+  "ZYZ",
+  "XXX"
+ ],
+ "key": {
+  "Z": {
+   "type": "forge:ore_dict",
+   "ore": "dyeOrange"
+  },
+  "Y": {
+   "type": "forge:ore_dict",
+   "ore": "dyeWhite"
+  },
+  "X": {
+   "item": "roadstuff:itembitumen",
+   "data": 1
+  }
+ },
+ "result": {
+  "item": "roadstuff:cone",
+  "data": 0,
+  "count": 4
+ }
+}

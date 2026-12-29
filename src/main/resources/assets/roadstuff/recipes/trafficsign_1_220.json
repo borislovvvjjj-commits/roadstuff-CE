@@ -1,0 +1,22 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "P",
+  "S"
+ ],
+ "key": {
+  "P": {
+   "type": "forge:ore_dict",
+   "ore": "plateIron"
+  },
+  "S": {
+   "type": "forge:ore_dict",
+   "ore": "stickIron"
+  }
+ },
+ "result": {
+  "item": "roadstuff:trafficsign",
+  "data": 1,
+  "count": 1
+ }
+}

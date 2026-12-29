@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "XXX",
+  "XXX",
+  "XXX"
+ ],
+ "key": {
+  "X": {
+   "item": "roadstuff:itembitumen",
+   "data": 0
+  }
+ },
+ "result": {
+  "item": "roadstuff:bitumenblock",
+  "data": 0,
+  "count": 1
+ }
+}
